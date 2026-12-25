@@ -52,12 +52,12 @@ export const demoLibrary = [
     description: 'An AI-assisted fact-checking interface for reviewing news articles and credibility signals.',
   },
   {
-    id: 'glade-trial', title: 'NOVA', platform: 'Figma Make', category: 'Productivity dashboard',
+    id: 'glade-trial', title: 'NOVA', platform: 'Interactive prototype', category: 'Productivity dashboard',
     url: 'https://glade-trial-81308901.figma.site',
     description: 'A personal dashboard for managing tasks, running focus timers, and checking daily activity.',
   },
   {
-    id: 'piece-string', title: 'P. Jogendra Portfolio', platform: 'Figma Make', category: 'Portfolio',
+    id: 'piece-string', title: 'P. Jogendra Portfolio', platform: 'Portfolio concept', category: 'Portfolio',
     url: 'https://piece-string-57183306.figma.site',
     description: 'A dark, typographic Data Science portfolio with interactive layouts and project navigation.',
   },
@@ -71,7 +71,7 @@ export const demoLibrary = [
 
 export const process = [
   ['Discuss', 'Define your audience, offer, and whether you need a prototype or website files.'],
-  ['Design', 'I explore layouts in Superdesign or Figma Make for you to review.'],
+  ['Design', 'I explore layouts in modern design tools for you to review.'],
   ['Build', 'Prepare the agreed deliverable and check the desktop and mobile layouts.'],
   ['Revise', 'Send consolidated feedback for each included round.'],
   ['Launch', 'Check links and any included forms, then hand over the approved files. Publishing is by agreement.'],
