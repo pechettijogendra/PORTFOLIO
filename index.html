@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- figma:head-start -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#E2E1DD" />
+    <meta name="description" content="Explore P. Jogendra’s live web demo library, landing-page design packages, and project handoff options." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="P. Jogendra — Landing Pages &amp; Data Science" />
+    <meta property="og:description" content="Live web demos and landing-page design packages by P. Jogendra." />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary" />
+    <title>P. Jogendra — Landing Pages &amp; Data Science</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./effects/motion.css" />
+    <link rel="stylesheet" href="./effects/design-interactions.css" />
+    <noscript><style>main > section, .rift, .closing, .site-header nav { display: none !important; }</style></noscript>
+    <!-- figma:head-end -->
+  </head>
+  <body id="top">
+    <!-- figma:body-start -->
+    <!-- UI symbols from https://dooicons.vercel.app (stroke style). -->
+    <svg width="0" height="0" aria-hidden="true" focusable="false">
+      <symbol id="doo-arrow-right-up" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.999 5.516a30.2 30.2 0 0 1 7.797-.152.94.94 0 0 1 .568.272m.12 8.365a30.2 30.2 0 0 0 .152-7.797.95.95 0 0 0-.272-.568m0 0L5.636 18.364" fill="none"/></symbol>
+      <symbol id="doo-download-bar-down" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5m1-9.83a30.2 30.2 0 0 0 5.406 5.62c.174.14.384.21.594.21m6-5.83a30.2 30.2 0 0 1-5.406 5.62A.95.95 0 0 1 12 16m0 0V4" fill="none"/></symbol>
+      <symbol id="doo-water-droplet" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3c13 11 5.712 18 0 18s-13-7 0-18Z" fill="none"/></symbol>
+      <symbol id="doo-arrow-down" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 14.17a30.2 30.2 0 0 0 5.406 5.62c.174.14.384.21.594.21m6-5.83a30.2 30.2 0 0 1-5.406 5.62A.95.95 0 0 1 12 20m0 0V4" fill="none"/></symbol>
+      <symbol id="doo-rotate-left" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6.215 2.67a15 15 0 0 0-1.049 3.726c-.049.335.215.485.479.586l.094.035m0 0A8 8 0 1 1 4.25 14m1.489-6.983a15 15 0 0 0 3.476.85" fill="none"/></symbol>
+      <symbol id="doo-arrow-up" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 9.83a30.2 30.2 0 0 1 5.406-5.62A.95.95 0 0 1 12 4m6 5.83a30.2 30.2 0 0 0-5.406-5.62A.95.95 0 0 0 12 4m0 0v16" fill="none"/></symbol>
+      <symbol id="doo-multiple-cross-cancel-default" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 18 6-6m0 0 6-6m-6 6L6 6m6 6 6 6" fill="none"/></symbol>
+      <symbol id="doo-plus-default" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19v-7m0 0V5m0 7H5m7 0h7" fill="none"/></symbol>
+      <symbol id="doo-copy-default" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16.902 16.902a4 4 0 0 0 .643-.147 5 5 0 0 0 3.21-3.21C21 12.792 21 11.861 21 10s0-2.792-.245-3.545a5 5 0 0 0-3.21-3.21C16.792 3 15.861 3 14 3s-2.792 0-3.545.245a5 5 0 0 0-3.21 3.21 4 4 0 0 0-.147.643m9.804 9.804C17 16.239 17 15.372 17 14c0-1.861 0-2.792-.245-3.545a5 5 0 0 0-3.21-3.21C12.792 7 11.861 7 10 7c-1.373 0-2.24 0-2.902.098m9.804 9.804a4 4 0 0 1-.147.643 5 5 0 0 1-3.21 3.21C12.792 21 11.861 21 10 21s-2.792 0-3.545-.245a5 5 0 0 1-3.21-3.21C3 16.792 3 15.861 3 14s0-2.792.245-3.545a5 5 0 0 1 3.21-3.21c.198-.065.407-.112.643-.147" fill="none"/></symbol>
+      <symbol id="doo-arrow-left" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.83 6a30.2 30.2 0 0 0-5.62 5.406A.95.95 0 0 0 4 12m5.83 6a30.2 30.2 0 0 1-5.62-5.406A.95.95 0 0 1 4 12m0 0h16" fill="none"/></symbol>
+      <symbol id="doo-arrow-right" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.17 6a30.2 30.2 0 0 1 5.62 5.406c.14.174.21.384.21.594m-5.83 6a30.2 30.2 0 0 0 5.62-5.406A.95.95 0 0 0 21 12m0 0H3" fill="none"/></symbol>
+    </svg>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="#top" aria-label="P. Jogendra, back to top">
+          <span class="brand-mark" aria-hidden="true">PJ<span>.</span></span>
+          <span class="brand-name mono">Portfolio</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="#services">Services</a>
+          <a href="#library">Demo library</a>
+          <a href="#process">Process</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <span class="header-location mono"><span class="status-dot"></span><span data-person="location"></span></span>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <noscript>
+        <section class="shell no-script">
+          <h1>P. Jogendra</h1>
+          <p>Third-year B.Tech Data Science student in India, graduating May 2028. Focused on data engineering, NLP/LLMs, and GPU and Edge AI.</p>
+          <p><a href="mailto:pechettijogendra@gmail.com">pechettijogendra@gmail.com</a></p>
+          <p>Enable JavaScript to explore the demo library and full portfolio.</p>
+        </section>
+      </noscript>
+
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-body">
+          <div class="hero-copy">
+            <div class="hero-kicker">
+              <p class="hero-byline" id="hero-name"><span data-person="name">P. Jogendra</span></p>
+              <span class="hero-rule" aria-hidden="true"></span>
+              <span class="mono">UI/UX Design / Data Science</span>
+              <button class="effect-trigger" id="hero-ripple" type="button" aria-label="Ripple name" title="Ripple name" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#doo-water-droplet"/></svg></button>
+            </div>
+            <h1 id="hero-title">Landing pages that <span>explain your offer clearly</span></h1>
+          </div>
+          <p class="hero-lead">I design landing pages for startups, creators, and course sellers using Superdesign or Figma Make.</p>
+          <div class="hero-rail">
+            <div class="hero-actions">
+              <a class="action action-primary" href="#library">View my work <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#doo-arrow-right-up"/></svg></a>
+              <a class="action action-outline" id="hero-whatsapp" href="#contact" aria-describedby="whatsapp-note">Chat on WhatsApp <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#doo-arrow-right-up"/></svg></a>
+            </div>
+            <p class="hero-meta mono"><span data-person="degree"></span><span>Class of <span data-person="graduation"></span></span></p>
+            <p class="hero-action-note" id="whatsapp-note">WhatsApp isn’t listed yet. Use the email form below.</p>
+          </div>
+          <figure class="hero-figure" id="drafting-lens">
+            <div class="hero-image">
+              <img src="./assets/hero-web-design.webp" alt="A paper wireframe beside desktop and mobile versions of the same landing page" width="1792" height="768" fetchpriority="high" />
+              <span class="draft-grid" aria-hidden="true"></span>
+              <button class="draft-toggle mono" type="button" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#doo-plus-default"/></svg> Drafting grid</button>
+            </div>
+            <figcaption class="mono"><span><b>Fig. 01</b> / From wireframe to web</span><a href="#services">Scroll to explore <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#doo-arrow-down"/></svg></a></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section shell" id="services" aria-labelledby="services-title">
+        <div class="section-head">
+          <div>
+            <p class="section-index mono"><span>01</span> / SERVICES</p>
+            <h2 id="services-title">Choose a <em>package.</em></h2>
+          </div>
+          <p class="section-description">I use vibe design—an AI-assisted UI/UX workflow—to shape the layout, user flow, and visual style of your page.</p>
+        </div>
+        <div class="service-grid" id="service-grid"></div>
+        <p class="service-handoff"><strong class="mono">Project handoff</strong><span>You’ll receive the agreed project files as a ZIP, or in another format we agree on before work starts.</span></p>
+      </section>
+
+      <section class="section section-rule shell" id="library" aria-labelledby="library-title">
+        <div class="rift" id="project-rift">
+          <span class="mono" aria-hidden="true">01 / Services <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#doo-arrow-right"/></svg> 02 / Demo library</span>
+          <svg class="rift-seam" viewBox="0 0 1000 80" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <path class="rift-halo" d="M0 41 89 40 133 46 226 37 277 46 319 15 362 59 406 34 458 40 514 22 562 64 608 33 663 43 731 36 789 46 832 36 903 41 1000 39"/>
+            <path class="rift-line" d="M0 41 89 40 133 46 226 37 277 46 319 15 362 59 406 34 458 40 514 22 562 64 608 33 663 43 731 36 789 46 832 36 903 41 1000 39"/>
+          </svg>
+          <button class="effect-trigger" type="button" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#doo-rotate-left"/></svg> Replay rift</button>
+        </div>
+        <div class="section-head">
+          <div>
+            <p class="section-index mono"><span>02</span> / LIVE WEB WORK</p>
+            <h2 id="library-title">Demo <em>library.</em></h2>
+          </div>
+          <p class="section-description">Browse websites and interactive demos from Superdesign, Lovable, and Figma Make. Select a screenshot to inspect it, or open the live site.</p>
+        </div>
+        <div class="project-bar">
+          <div class="project-filters" id="demo-filters" role="group" aria-label="Filter demos by platform"></div>
+          <p class="project-count mono" id="demo-count" role="status"></p>
+        </div>
+        <div class="sample-grid" id="demo-grid"></div>
+      </section>
+
+      <section class="section section-rule shell" id="process" aria-labelledby="process-title">
+        <div class="section-head">
+          <div>
+            <p class="section-index mono"><span>03</span> / PROCESS</p>
+            <h2 id="process-title">From brief <em>to handoff.</em></h2>
+          </div>
+          <p class="section-description">You’ll review the design and approve the final version before I hand it over.</p>
+        </div>
+        <ol class="process-list" id="process-list"></ol>
+        <div class="assembly" id="page-assembly" data-stage="wireframe">
+          <div class="assembly-copy">
+            <p class="mono assembly-kicker">03.1 / Interactive study</p>
+            <h3>A page, <em>layer by layer.</em></h3>
+            <p>Switch between three design passes to see how a landing page takes shape.</p>
+            <div class="study-controls" role="group" aria-label="Page assembly stage">
+              <button type="button" aria-pressed="true" data-stage="wireframe">Wireframe</button>
+              <button type="button" aria-pressed="false" data-stage="hierarchy">Hierarchy</button>
+              <button type="button" aria-pressed="false" data-stage="finish">Finish</button>
+            </div>
+            <p class="assembly-note" role="status">Block out the headline, visual, and primary action before styling the page.</p>
+          </div>
+          <div class="assembly-stage" aria-hidden="true">
+            <div class="assembly-meta mono"><span>Layout specimen</span><span class="assembly-number">01 / 03</span></div>
+            <div class="assembly-stack">
+              <div class="assembly-sheet">
+                <div class="assembly-window mono"><span></span> Web / 01</div>
+                <div class="assembly-body">
+                  <div class="assembly-sheet-copy">
+                    <div class="assembly-skeleton"><i></i><i></i><i></i><i></i></div>
+                    <div class="assembly-type"><span class="mono">Independent studio</span><strong>Make the<br />offer clear.</strong><span class="assembly-cta">See the work</span></div>
+                  </div>
+                  <div class="assembly-art"></div>
+                </div>
+                <div class="assembly-foot"><i></i><i></i><i></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-rule about shell" id="about" aria-labelledby="about-title">
+        <div class="about-copy">
+          <p class="section-index mono"><span>04</span> / ABOUT ME</p>
+          <h2 id="about-title">From raw data<br />to <em>intelligent systems.</em></h2>
+          <p class="section-description" data-person="about"></p>
+          <dl class="about-facts" id="about-facts"></dl>
+          <p class="about-availability mono"><span class="status-dot"></span> <span data-person="goalLabel"></span></p>
+          <figure class="chip-study">
+            <img src="./assets/hero-chip.webp" alt="A graphite and aluminum processor casting a long shadow" width="1440" height="810" loading="lazy" decoding="async" />
+            <figcaption><b class="mono">GPU computing</b><span>A study in silicon</span></figcaption>
+          </figure>
+        </div>
+        <figure class="data-figure">
+          <figcaption class="figure-top"><span>Data systems</span><span class="mono">FIG. 02 / Particle morph</span></figcaption>
+          <div id="data-diagram" class="data-diagram" aria-hidden="true"></div>
+        </figure>
+      </section>
+
+      <section class="section section-rule shell" id="skills" aria-labelledby="skills-title">
+        <div class="section-head">
+          <div>
+            <p class="section-index mono"><span>04.1</span> / SKILLS &amp; FOCUS</p>
+            <h2 id="skills-title">Tools &amp; <em>interests.</em></h2>
+          </div>
+          <p class="section-description">Python and SQL are my Data Science tools. The other cards describe areas I’m exploring.</p>
+        </div>
+        <div class="skill-grid" id="skill-grid"></div>
+      </section>
+
+      <section class="section section-rule shell" id="resume" aria-labelledby="resume-title">
+        <div class="section-head">
+          <div>
+            <p class="section-index mono"><span>04.2</span> / RESUME &amp; ROADMAP</p>
+            <h2 id="resume-title">What’s <em>next.</em></h2>
+          </div>
+          <div id="resume-action"></div>
+        </div>
+        <div class="roadmap">
+          <div class="roadmap-grid" aria-hidden="true"></div>
+          <ol class="timeline" id="timeline"></ol>
+        </div>
+      </section>
+
+      <section class="section section-rule faq shell" id="faq" aria-labelledby="faq-title">
+        <div>
+          <p class="section-index mono"><span>05</span> / LANDING PAGE FAQ</p>
+          <h2 id="faq-title">Before we <em>start.</em></h2>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </section>
+
+      <div class="closing">
+        <section class="walkthrough shell" aria-labelledby="walkthrough-title">
+          <div class="walkthrough-camera" aria-hidden="true">
+            <div class="doorway-art">
+              <div class="doorway doorway-outer"></div><div class="doorway doorway-mid"></div><div class="doorway doorway-inner"></div><div class="doorway doorway-center"></div>
+              <span class="doorway-horizon"></span>
+            </div>
+          </div>
+          <div class="walkthrough-label">
+            <h2 id="walkthrough-title" class="mono"><span>FIG. 03</span> / ROAD AHEAD</h2>
+            <ol id="walkthrough-milestones" class="mono"></ol>
+          </div>
+        </section>
+
+        <section class="section section-rule shell contact" id="contact" aria-labelledby="contact-title">
+          <div class="contact-copy">
+            <p class="section-index mono"><span>06</span> / CONTACT</p>
+            <h2 id="contact-title">Let’s <em>talk.</em></h2>
+            <p class="section-description">Tell me what you’re offering, who it’s for, and what you’d like visitors to do next.</p>
+            <p class="section-description" data-person="contact"></p>
+            <div class="contact-panel">
+              <p class="mono">Direct contact</p>
+              <div id="contact-actions" class="contact-actions"></div>
+              <p class="copy-status" id="copy-status" role="status"></p>
+              <ul class="contact-socials" id="contact-socials" aria-label="Other contact and resume links"></ul>
+            </div>
+          </div>
+          <form class="contact-form" id="contact-form" method="post" aria-labelledby="contact-form-title" aria-describedby="contact-form-note">
+            <h3 id="contact-form-title">Tell me about your project</h3>
+            <p id="contact-form-note">This opens a draft in your email app. Nothing is sent until you send it there.</p>
+            <div class="contact-fields">
+              <label>Name<input name="name" autocomplete="name" maxlength="100" required /></label>
+              <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required /></label>
+              <label>Project type<select name="project" required>
+                <option value="">Choose one</option>
+                <option>Landing page — undecided</option>
+                <option>Internship or hiring</option>
+                <option>Other</option>
+              </select></label>
+              <label>Budget (optional)<input name="budget" placeholder="e.g. ₹6,000" maxlength="60" /></label>
+              <label class="contact-message">Message<textarea name="message" rows="4" maxlength="1000" required></textarea></label>
+            </div>
+            <button class="action action-primary" type="submit" disabled>Open email draft <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#doo-arrow-right-up"/></svg></button>
+            <p class="form-status" id="contact-form-status" role="status"></p>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner mono">
+        <span><span class="footer-mark">PJ.</span> <span data-person="name"></span> / Portfolio</span>
+        <a href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#doo-arrow-up"/></svg></a>
+      </div>
+    </footer>
+
+    <dialog id="layout-dialog" class="layout-dialog" aria-labelledby="layout-dialog-title" data-lenis-prevent>
+      <div class="dialog-top">
+        <p class="section-index mono"><span>LAYOUT</span> / RESPONSIVE STUDY</p>
+        <form method="dialog"><button class="icon-button" type="submit" aria-label="Close layout preview" autofocus><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#doo-multiple-cross-cancel-default"/></svg></button></form>
+      </div>
+      <h2 id="layout-dialog-title"></h2>
+      <div class="layout-toolbar">
+        <div class="study-controls" role="group" aria-label="Preview screen size">
+          <button type="button" aria-pressed="true" data-layout="desktop">Desktop</button>
+          <button type="button" aria-pressed="false" data-layout="mobile">Mobile</button>
+        </div>
+        <a class="project-open" id="layout-demo-link" target="_blank" rel="noopener noreferrer" aria-label="View live demo (opens in a new tab)">View live demo <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#doo-arrow-right-up"/></svg></a>
+      </div>
+      <div class="layout-stage" data-layout="desktop">
+        <img id="layout-preview-image" alt="" decoding="async" />
+      </div>
+    </dialog>
+
+    <dialog id="project-dialog" aria-labelledby="project-dialog-title" data-lenis-prevent>
+      <div class="dialog-top">
+        <p class="section-index mono"><span>LIBRARY</span> / DEMO NOTES</p>
+        <form method="dialog"><button class="icon-button" type="submit" aria-label="Close demo notes" autofocus><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#doo-multiple-cross-cancel-default"/></svg></button></form>
+      </div>
+      <h2 id="project-dialog-title"></h2>
+      <div id="project-dialog-content"></div>
+    </dialog>
+    <script type="module" src="./main.js"></script>
+    <!-- figma:body-end -->
+  </body>
+</html>

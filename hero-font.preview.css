@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Godger Rounded Disco Demo';
+  src: url('./assets/godger-rounded-disco-demo.otf') format('opentype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0020, U+0041-005A, U+0061-007A;
+}
+
+.hero h1 {
+  font-family: 'Godger Rounded Disco Demo', var(--font-display);
+  font-size: clamp(2.65rem, 7.25vw, 7.3rem);
+  letter-spacing: -.015em;
+}

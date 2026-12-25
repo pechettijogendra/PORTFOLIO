@@ -1,0 +1,11 @@
+{
+  "title": "JOGENDRA",
+  "description": "An immersive portfolio for data science student P. Jogendra, showcasing projects, skills, experience, and contact details for recruiters and internship opportunities.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
